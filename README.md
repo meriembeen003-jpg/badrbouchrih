@@ -1,6 +1,8 @@
 # Badr Bouchrih
 
-HR master's graduate in Casablanca, Morocco. I read physics, philosophy of mind and the philosophy of science, and I keep an index of what I have worked through: [reading-map](https://github.com/badrbouchrih/reading-map).
+Human resources. Master's in Human Resource Management (MRH), Casablanca, Morocco: recruitment, personnel administration and payroll.
+
+Physics and philosophy of mind are a personal curiosity, not my field. I keep an index of the books I take notes on: [reading-map](https://github.com/badrbouchrih/reading-map).
 
 What is on the shelf: the DK foundation books on physics, astronomy, biology and the brain; Carlo Rovelli on time and quantum mechanics; David Chalmers on consciousness; Max Tegmark on the universe as a mathematical structure.
 
